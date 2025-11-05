@@ -1,0 +1,11 @@
+# This file is kept for reference but root netlify.toml takes precedence
+# The root netlify.toml handles both frontend and backend deployment
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
